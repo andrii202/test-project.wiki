@@ -27,3 +27,12 @@ Test cases
 | User can send and receive the message in group chats | |
 | User can block a user to prevent any message from getting received from the blocked contact | |
 | **Video call**  | 
+| User can select another user and select the video call option | |
+| User can make a video call with the camera on | |
+| User receives a notification if the internet speed is not enough for a good connection | |
+| Video recording functionality is working fine during video chat |
+| Sound recording functionality is working fine during video chat |
+| When the User will close the chat, then it should disconnect another user | |
+| Mute/ un-mute to sound functionality is working fine |
+| User can use other device functionality during the video call| |
+| User can text along with the video calling |
