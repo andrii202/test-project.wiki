@@ -1,43 +1,8 @@
 > ## Test cases
 
-| Title |
-| ---- |
-| **Message sending**  | 
-| User can choose a contact and open message screen |
-| User is able to send messages by tapping [Send] button |
-| User can delete messages he has sent earlier |
-| User sees the time of sending each of his messages |
-| User sees an indicator when the message reaches |
-| **Message receiving**  | 
-| User receives a notification when a new message is received |
-| User can see a preview of the received message |
-| User can see when each message is received |
-| **Video call**  | 
-| User receives a notification if the internet speed is not enough for a good connection |
-| Video recording functionality is working fine during video chat |
-| When the User will close the chat, then it should disconnect another user |
 
-
-
-> ## Bug report (theoretically possible bugs)
- **1 Bug**
-
-| Item | Description |
-| ---- | ----------- |
-| Title | The application stops working when the user starts video call |
-| Environment | Xiaomi Redmi Note 9, Android 11 |
-| Steps to reproduce | 1.Open the app. 2. Choose the chat. 3. Open the menu in the "Message" screen header. 4. Tap on [Videocall] button   |
-| Expected Result | Video call screen opens and the connection is established |
-| Actual Result | Mobile application shuts down |
-| Severity/Priority | Blocker |
-
- **2 Bug**
-
-| Item | Description |
-| ---- | ----------- |
-| Title | The User profile image is not displayed on a [Settings] screen |
-| Environment | Xiaomi Redmi Note 9, Android 11 |
-| Steps to reproduce | 1.Open the app. 2. Tap on the recipient [Menu] button at the top of the [Main] screen. 3. Tap on the [Settings] button. |
-| Expected Result | The user sees his current profile picture |
-| Actual Result | The user does not see his current profile picture |
-| Severity/Priority | Low |
+| Title | Description | Test Steps | Attachment |
+|----------|-----------|------------|------------|
+| Contacts screen - <br/>Move to the conversation with a specific user | User can choose a contact and open message screen | 1. Open Telegram App. <br/>2. Open menu by tapping on menu icon at the left top corner of the screen.<br/>3. Open Contacts screen by tapping on [Contacts] button on sliding menu page<br/>4. Find the contact via scrolling the contacts list.<br/>5. Choose the contact by tapping on it.| Attachment |
+| Messaging screen - <br/>Sending a message | User is able to send messages from [Messaging] screen | 1. Open Telegram App.<br/>2. Go to chat with another user by tapping on chat on [Main] screen.<br/>3. Start creating a message(open keyboard) by tapping on "Message" field<br/>4. Enter "Hello!" to the "Message" field<br/>5. Tap on [Send] button | Attachment |
+| Messaging screen - <br/>Receiving a message | User is able to receive messages | 1. Open Telegram App.<br/>2. Send message with "NEW MESSAGE" text to current User(Receiver) from another Account(Sender).<br/>3. Open [Messaging screen] with Sender by tapping on appropriate сhat on "Main" screen.<br/>4. Check for a new message on the [Messaging screen] screen. | Attachment |
