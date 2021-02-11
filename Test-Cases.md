@@ -20,7 +20,7 @@
 | Steps to reproduce | 1. Open Telegram App. <br/>2. Go to "Messaging" screen with another user by tapping on chat on [Main] screen.<br/> 3. Tap and hold [Mic] button at the right bottom corner of the screen. <br/> |
 | Expected Result | When the User tap and hold the button, the audio message recording starts |
 | Actual Result | Mobile application shuts down |
-| Severity/Priority | Blocker |
+| Severity/Priority | Critical |
 
  **TGM-2**
 
